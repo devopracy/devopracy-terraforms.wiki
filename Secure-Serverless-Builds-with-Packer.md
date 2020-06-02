@@ -18,3 +18,8 @@ The service is provided by meta-automation: several underlying services are conn
 * [Dirty Little Packer API](https://github.com/devopracy/dirty-little-packer-api) by Devopracy
 * [Ansible](https://www.ansible.com/) packed for local provisioning
 * [Testinfra](https://testinfra.readthedocs.io/en/latest/) a python package for testing server builds
+This is a distributed application, stored in more than one repository. The repos holding code and configuration for the pipeline are:
+*[devopracy-terraforms](https://github.com/devopracy/devopracy-terraforms) for the tf code to deploy the lambda, function, iam roles and policies, DNS records, etc. Cloud resources outside of the box essentially.
+*[packerfiles](https://github.com/devopracy/packerfiles) A new repository to store all of the packerfiles for ansible roles. Note that previously I was organizing the devopracy code differently with the cookbook and packerfiles in different repos. Ansible and more experience with packer have changed how I handle automations on the server (inside the box).
+* [Dirty Little Packer API](https://github.com/devopracy/dirty-little-packer-api) A thin wrapper written in Golang for a few functions of the Packer CLI. Wrapping in an API has several advantages; the README has details.
+* [devopracy-ansible](https://github.com/devopracy/devopracy-ansible) ansible playbooks for roles. Test code for Testinfra will also be stored with the playbooks. Note I only run ansible locally, and don't connect with SSH. 
