@@ -1,3 +1,6 @@
+## What
+![diagram of the packer-lambda build pipeline](https://github.com/devopracy/devopracy-terraforms/blob/master/packer-lambda.jpg)
+This project is a very lean automation for building Packer images on AWS and GCP. 
 ## Why
 While traditional Java buildservers like Jenkins and Team City are still probably the best choice for application builds, they don't work as well for complex automation in distributed systems. An application build ultimately doesn't require much orchestration as it likely takes place on a single server. Deploying that application with context securely is a much more complex operation. Meta-automation on the cloud is very heavy with error handling and control structures. I find the tools for programming automation on a buildserver to be poor in comparison to any general programming language. One of the worst programming environments I've ever experienced was during a contract where I had to write Jenkins pipelines with Groovy and Powershell in the dumb little script box in the UI. Never again.
 
