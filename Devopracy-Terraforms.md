@@ -1,4 +1,4 @@
-# Devopracy Terraforms
+## Introduction
 
 The devopracy-terraforms repository stores some basic configurations for cloud utilities built on AWS or GCP. The projects contained here will connect to other repositories in the devopracy organization. One definition of a distributed application is that it is contained in more than one repo. A lambda may serve an executable for example: in that case the code for the script is not here with the configuration but stored in its own repository. This makes it easier to understand versioning and allows for isolated handling in deployment, and gives us more flexibility to extend or update the service. It also allows me to generalize the cloud configurations, and reuse code more efficiently.
 
