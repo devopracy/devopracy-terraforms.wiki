@@ -11,4 +11,4 @@ I usually deploy services in their own workspace for ease of operations - exclud
 
 ## Services
 Read the design docs for a service on the service page. The implementation and deployment details will be in README files in the codebase. There is currently one service being built:
-
+* [Secure Serverless Builds with Packer](https://github.com/devopracy/devopracy-terraforms/wiki/Secure-Serverless-Builds-with-Packer)
