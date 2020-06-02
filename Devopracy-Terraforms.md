@@ -10,4 +10,5 @@ For the sake of clarity the terraform code is organized with the following conce
 I usually deploy services in their own workspace for ease of operations - excluding the persistent resources like buckets, DNS, or databases. Persistent resources can be in their own workspace or defined in the project; you can easily deploy a service without touching its database in this model. Working with terraform I prefer to have many workspaces as this provides safety in automation.
 
 ## Services
-Read the design docs for a service on the service page. The implementation and deployment details will be in README files in the codebase. 
+Read the design docs for a service on the service page. The implementation and deployment details will be in README files in the codebase. There is currently one service being built:
+
